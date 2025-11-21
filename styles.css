@@ -1,0 +1,223 @@
+* {
+  margin: 0%;
+  padding: 0;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+.profile img {
+  border-radius: 10rem;
+  height: 2rem;
+}
+.profile {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 15rem;
+}
+.payment {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+}
+.pf {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+.das {
+  display: flex;
+  flex-direction: row;
+  gap: 0.75rem;
+}
+.dash-board {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+  background-color: rgb(59, 51, 51);
+  padding: 0.1rem 0.5rem;
+  justify-content: space-between;
+  border-radius: 0.75rem;
+}
+.order-section {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  width: 100%;
+  padding: 1rem;
+}
+.filters {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: rgb(160, 147, 147);
+  padding: 0.3rem 0.5rem;
+  border-radius: 0.5rem;
+}
+.ff {
+  display: flex;
+}
+.fff {
+  display: flex;
+}
+.og {
+  display: flex;
+  background-color: rgb(228, 222, 222);
+  color: black;
+  gap: 0.2rem;
+  padding: 0.2rem 0.3rem;
+  border-radius: 1rem;
+}
+.og svg {
+  fill: black;
+}
+
+.sot {
+  display: flex;
+  flex-direction: row;
+  gap: 0.75rem;
+}
+.searc {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+}
+.any {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.any a {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0.4rem 0.5rem;
+
+  border-radius: 0.5rem;
+}
+.icons {
+  display: flex;
+  flex-direction: row;
+}
+.icons svg {
+  fill: black;
+}
+.show {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  text-align: center;
+  justify-content: space-between;
+  padding-top: 2rem;
+  background-color: rgb(131, 117, 117);
+  padding: 0.75rem 1rem;
+}
+.next {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  align-items: center;
+  gap: 0.2rem;
+}
+.goo {
+  display: flex;
+}
+.ffff {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.orders-num {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  width: 100%;
+  row-gap: 1rem;
+}
+.ve {
+  background-color: rgb(94, 94, 200);
+
+  color: white;
+  padding: 0.3rem 1rem;
+  border-radius: 0.2rem;
+}
+.other {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 2rem;
+  background-color: whitesmoke;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+.can {
+  color: red;
+}
+.yes {
+  color: rgb(14, 195, 14);
+}
+.order {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+.no {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+  justify-content: space-between;
+  border: 2px solid wheat;
+  padding: 0.5rem;
+}
+.ag svg {
+  fill: black;
+}
+.product a {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  align-items: center;
+  background-color: rgb(94, 94, 200);
+  padding: 0.2rem 0.3rem;
+  border-radius: 1rem;
+}
+.bar svg path {
+  fill: black;
+}
+.order {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+}
+.o {
+  color: brown;
+}
+.container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+}
+.left-drawer {
+  height: auto;
+  width: 25%;
+  display: flex;
+  background-color: black;
+  color: white;
+  flex-direction: column;
+  padding: 1.5rem 1rem;
+  gap: 2rem;
+}
